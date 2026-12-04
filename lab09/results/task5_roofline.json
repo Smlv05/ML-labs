@@ -1,0 +1,137 @@
+{
+  "env": {
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "logical_cores": 12,
+    "os": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.8",
+    "torch": "2.3.1+cpu",
+    "torch_threads": 6,
+    "seed": 42,
+    "warmup": 10,
+    "reps": 100,
+    "physical_cores": 6,
+    "plugged_in": true,
+    "ram_gb": 16.9,
+    "onnxruntime": "1.18.0"
+  },
+  "peak_gflops": 518.4000000000001,
+  "peak_bw_gbs": 51.2,
+  "peak_inputs": {
+    "cores": 6,
+    "clock_ghz": 2.7,
+    "flops_per_cycle": 32
+  },
+  "ridge_flop_per_byte": 10.125000000000002,
+  "rows": [
+    {
+      "kind": "matmul",
+      "size": 128,
+      "time_ms": 0.0163,
+      "gflops": 257.319263803681,
+      "gbs": 12.061840490797547,
+      "intensity": 21.333333333333332,
+      "bound": "compute-bound",
+      "attainable_gflops": 518.4000000000001,
+      "pct_of_roof": 49.63720366583352
+    },
+    {
+      "kind": "matmul",
+      "size": 256,
+      "time_ms": 0.114,
+      "gflops": 294.3371228070175,
+      "gbs": 6.898526315789473,
+      "intensity": 42.666666666666664,
+      "bound": "compute-bound",
+      "attainable_gflops": 518.4000000000001,
+      "pct_of_roof": 56.77799436863763
+    },
+    {
+      "kind": "matmul",
+      "size": 512,
+      "time_ms": 0.7188,
+      "gflops": 373.44943795214243,
+      "gbs": 4.376360601001669,
+      "intensity": 85.33333333333333,
+      "bound": "compute-bound",
+      "attainable_gflops": 518.4000000000001,
+      "pct_of_roof": 72.03885762965709
+    },
+    {
+      "kind": "matmul",
+      "size": 1024,
+      "time_ms": 3.1529499999999997,
+      "gflops": 681.1029822864301,
+      "gbs": 3.9908377868345517,
+      "intensity": 170.66666666666666,
+      "bound": "compute-bound",
+      "attainable_gflops": 518.4000000000001,
+      "pct_of_roof": 131.3856061509317
+    },
+    {
+      "kind": "matmul",
+      "size": 2048,
+      "time_ms": 33.347449999999995,
+      "gflops": 515.1778976803324,
+      "gbs": 1.509310247110349,
+      "intensity": 341.3333333333333,
+      "bound": "compute-bound",
+      "attainable_gflops": 518.4000000000001,
+      "pct_of_roof": 99.378452484632
+    },
+    {
+      "kind": "add",
+      "size": 65536,
+      "time_ms": 0.0065,
+      "gflops": 10.082461538461539,
+      "gbs": 120.98953846153847,
+      "intensity": 0.08333333333333333,
+      "bound": "memory-bound",
+      "attainable_gflops": 4.266666666666667,
+      "pct_of_roof": 236.30769230769232
+    },
+    {
+      "kind": "add",
+      "size": 1048576,
+      "time_ms": 0.1185,
+      "gflops": 8.848742616033757,
+      "gbs": 106.18491139240507,
+      "intensity": 0.08333333333333333,
+      "bound": "memory-bound",
+      "attainable_gflops": 4.266666666666667,
+      "pct_of_roof": 207.39240506329116
+    },
+    {
+      "kind": "add",
+      "size": 4194304,
+      "time_ms": 1.6692,
+      "gflops": 2.512763000239636,
+      "gbs": 30.15315600287563,
+      "intensity": 0.08333333333333333,
+      "bound": "memory-bound",
+      "attainable_gflops": 4.266666666666667,
+      "pct_of_roof": 58.89288281811647
+    },
+    {
+      "kind": "add",
+      "size": 16777216,
+      "time_ms": 6.89635,
+      "gflops": 2.4327674784487447,
+      "gbs": 29.193209741384937,
+      "intensity": 0.08333333333333333,
+      "bound": "memory-bound",
+      "attainable_gflops": 4.266666666666667,
+      "pct_of_roof": 57.017987776142455
+    },
+    {
+      "kind": "add",
+      "size": 33554432,
+      "time_ms": 14.913350000000001,
+      "gflops": 2.249959398793698,
+      "gbs": 26.99951278552438,
+      "intensity": 0.08333333333333333,
+      "bound": "memory-bound",
+      "attainable_gflops": 4.266666666666667,
+      "pct_of_roof": 52.7334234092273
+    }
+  ]
+}

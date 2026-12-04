@@ -19,3 +19,4 @@ lab07/checkpoints/
 project/outputs/*.npy
 !project/outputs/baseline.pt
 lab07/checkpoints/
+data/ 

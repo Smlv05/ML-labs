@@ -1,0 +1,86 @@
+{
+  "env": {
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "logical_cores": 12,
+    "os": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.8",
+    "torch": "2.3.1+cpu",
+    "torch_threads": 6,
+    "seed": 42,
+    "warmup": 10,
+    "reps": 100,
+    "physical_cores": 6,
+    "plugged_in": true,
+    "ram_gb": 16.9,
+    "onnxruntime": "1.18.0"
+  },
+  "plateau_batch": 8,
+  "peak_batch": 32,
+  "rule": "next doubling gives < 10% gain",
+  "rows": [
+    {
+      "batch": 1,
+      "p50_ms": 0.9674,
+      "p95_ms": 1.1832399999999998,
+      "throughput_p50": 1033.6985734959685,
+      "throughput_p95": 845.1370812345763,
+      "ms_per_sample": 0.9674
+    },
+    {
+      "batch": 2,
+      "p50_ms": 1.4713500000000002,
+      "p95_ms": 1.730905,
+      "throughput_p50": 1359.2958847317088,
+      "throughput_p95": 1155.4649157521644,
+      "ms_per_sample": 0.7356750000000001
+    },
+    {
+      "batch": 4,
+      "p50_ms": 2.1296999999999997,
+      "p95_ms": 2.333385,
+      "throughput_p50": 1878.1988073437578,
+      "throughput_p95": 1714.247755942547,
+      "ms_per_sample": 0.5324249999999999
+    },
+    {
+      "batch": 8,
+      "p50_ms": 3.46775,
+      "p95_ms": 3.5835049999999997,
+      "throughput_p50": 2306.971379136328,
+      "throughput_p95": 2232.4511895476635,
+      "ms_per_sample": 0.43346875
+    },
+    {
+      "batch": 16,
+      "p50_ms": 6.4071,
+      "p95_ms": 6.933205,
+      "throughput_p50": 2497.229635872704,
+      "throughput_p95": 2307.7350229799927,
+      "ms_per_sample": 0.40044375
+    },
+    {
+      "batch": 32,
+      "p50_ms": 12.73475,
+      "p95_ms": 13.383785,
+      "throughput_p50": 2512.8094387404544,
+      "throughput_p95": 2390.9529329707557,
+      "ms_per_sample": 0.3979609375
+    },
+    {
+      "batch": 64,
+      "p50_ms": 25.4699,
+      "p95_ms": 26.14036,
+      "throughput_p50": 2512.769975539755,
+      "throughput_p95": 2448.321293203307,
+      "ms_per_sample": 0.3979671875
+    },
+    {
+      "batch": 128,
+      "p50_ms": 51.999849999999995,
+      "p95_ms": 55.59975499999999,
+      "throughput_p50": 2461.5455621506603,
+      "throughput_p95": 2302.1684178284604,
+      "ms_per_sample": 0.40624882812499996
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "env": {
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "logical_cores": 12,
+    "os": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.8",
+    "torch": "2.3.1+cpu",
+    "torch_threads": 6,
+    "seed": 42,
+    "warmup": 10,
+    "reps": 100,
+    "physical_cores": 6,
+    "plugged_in": true,
+    "ram_gb": 16.9,
+    "onnxruntime": "1.18.0"
+  },
+  "threads": 4,
+  "onnx_file": "C:\\Users\\Nitro\\Desktop\\ML labs\\lab08\\export\\baseline.onnx",
+  "max_abs_output_diff": 3.337860107421875e-06,
+  "trials": 5,
+  "per_runtime": {
+    "pytorch": {
+      "pooled": {
+        "p50": 1.3198500000000002,
+        "p95": 1.9916549999999997,
+        "p99": 2.8829859999999994,
+        "mean": 1.405611,
+        "std": 0.3631399193990138,
+        "min": 1.0012,
+        "max": 5.1806
+      },
+      "trial_medians_ms": [
+        1.3447,
+        1.32455,
+        1.35925,
+        1.23285,
+        1.32535
+      ],
+      "run_to_run_range_ms": 0.12640000000000007,
+      "run_to_run_cv_pct": 3.7496510120938757
+    },
+    "onnxruntime": {
+      "pooled": {
+        "p50": 0.364,
+        "p95": 0.4322949999999999,
+        "p99": 0.6806959999999997,
+        "mean": 0.33705799999999997,
+        "std": 0.17718233782653212,
+        "min": 0.2223,
+        "max": 3.7821
+      },
+      "trial_medians_ms": [
+        0.28445,
+        0.3653,
+        0.3721,
+        0.37685,
+        0.23585
+      ],
+      "run_to_run_range_ms": 0.14100000000000001,
+      "run_to_run_cv_pct": 19.409672727572826
+    }
+  },
+  "comparison": {
+    "median_diff_ms_pt_minus_ort": 0.9600500000000001,
+    "speedup_pt_over_ort": 3.6281138790035588,
+    "run_to_run_noise_ms": 0.14100000000000001,
+    "bootstrap95_ci_ms": [
+      0.9299,
+      0.97310125
+    ],
+    "trial_ranges_do_not_overlap": true,
+    "difference_exceeds_variation": true,
+    "verdict": "onnxruntime is faster by 0.9601 ms; this EXCEEDS run-to-run variation"
+  }
+}

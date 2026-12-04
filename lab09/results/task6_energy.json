@@ -1,0 +1,55 @@
+{
+  "env": {
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "logical_cores": 12,
+    "os": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.8",
+    "torch": "2.3.1+cpu",
+    "torch_threads": 6,
+    "seed": 42,
+    "warmup": 10,
+    "reps": 100,
+    "physical_cores": 6,
+    "plugged_in": true,
+    "ram_gb": 16.9,
+    "onnxruntime": "1.18.0"
+  },
+  "training": {
+    "run": "training",
+    "duration_s": 86.30102039990015,
+    "energy_kwh": 0.0007636449560433274,
+    "emissions_kg_co2eq": 0.0004835613682254041,
+    "cpu_energy_kwh": 0.000540421549975872,
+    "ram_energy_kwh": 6.477272375145446e-05,
+    "cpu_power_w": 22.5,
+    "cpu_model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "country": "POL",
+    "epochs": 1,
+    "train_images": 60000,
+    "test_acc": 0.8987
+  },
+  "inference": {
+    "run": "inference",
+    "duration_s": 34.38684079993982,
+    "energy_kwh": 0.0003077678617513861,
+    "emissions_kg_co2eq": 0.0001948872275611067,
+    "cpu_energy_kwh": 0.0002150196492671966,
+    "ram_energy_kwh": 3.309066475818838e-05,
+    "cpu_power_w": 22.5,
+    "cpu_model": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "country": "POL",
+    "test_passes": 6,
+    "images": 60000
+  },
+  "inference_energy_per_image_kwh": 5.129464362523102e-09,
+  "inference_energy_per_10k_pass_kwh": 5.129464362523101e-05,
+  "inference_co2_per_image_g": 3.2481204593517784e-06,
+  "images_to_match_one_training_epoch": 148874.21026309705,
+  "limitations": [
+    "CPU power on Windows without RAPL / Intel Power Gadget is estimated from TDP x load, not measured",
+    "RAM energy is a fixed W-per-GB model, not measured",
+    "Grid intensity is a yearly national average for Poland, not the real-time mix",
+    "Excludes idle baseline, screen, cooling, embodied (manufacturing) carbon",
+    "Sampling every 1 s: very short runs are noisy, so inference was repeated >= 30 s"
+  ]
+}
