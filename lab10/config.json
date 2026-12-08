@@ -1,0 +1,36 @@
+{
+  "model_path": "artifacts/model.pt",
+  "norm_mean": 0.285898,
+  "norm_std": 0.352941,
+  "torch_threads": 1,
+  "lab8_accuracy": 0.9369,
+  "regression_margin": 0.02,
+  "lab9_offline_ms": {
+    "p50": 1.12,
+    "p95": 1.378,
+    "p99": 1.493
+  },
+  "drift": {
+    "window": 200,
+    "check_every": 100,
+    "ks_p_threshold": 0.01,
+    "psi_threshold": 0.2,
+    "psi_bins": 10
+  },
+  "retraining": {
+    "consecutive_drift_days": 3,
+    "max_accuracy_drop": 0.05
+  },
+  "class_names": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ]
+}
