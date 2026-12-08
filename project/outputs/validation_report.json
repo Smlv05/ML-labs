@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "checks": {
+    "audio_16k_mono": true,
+    "max_length_1s": true,
+    "missing_audio_below_1pct": true,
+    "no_speaker_overlap": true,
+    "no_file_overlap": true,
+    "all_classes_in_every_split": true,
+    "features_finite": true,
+    "feature_shape_40x98": true
+  },
+  "stats": {
+    "resampled": 0,
+    "not_mono": 0,
+    "too_long": 0,
+    "padded_train": 11,
+    "padded_dev": 3,
+    "padded_test": 0,
+    "missing_audio_train": 0,
+    "missing_audio_dev": 0,
+    "missing_audio_test": 0
+  },
+  "speaker_overlap": {
+    "train-dev": 0,
+    "train-test": 0,
+    "dev-test": 0
+  },
+  "n_speakers": {
+    "train": 92,
+    "dev": 1,
+    "test": 1
+  },
+  "class_counts": {
+    "train": {
+      "бул": 731,
+      "менен": 421,
+      "эле": 410,
+      "бир": 366,
+      "деп": 361,
+      "мен": 323,
+      "жок": 303,
+      "эмес": 298,
+      "бирок": 297,
+      "алар": 256,
+      "_silence_": 377,
+      "_unknown_": 377
+    },
+    "dev": {
+      "бул": 132,
+      "менен": 92,
+      "эле": 95,
+      "бир": 66,
+      "деп": 76,
+      "мен": 62,
+      "жок": 69,
+      "эмес": 76,
+      "бирок": 74,
+      "алар": 61,
+      "_silence_": 80,
+      "_unknown_": 80
+    },
+    "test": {
+      "бул": 169,
+      "менен": 96,
+      "эле": 78,
+      "бир": 67,
+      "деп": 67,
+      "мен": 79,
+      "жок": 70,
+      "эмес": 59,
+      "бирок": 55,
+      "алар": 53,
+      "_silence_": 79,
+      "_unknown_": 79
+    }
+  }
+}

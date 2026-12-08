@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08 17:24",
+  "seed": 42,
+  "dataset": "MLCommons Multilingual Spoken Words Corpus, 'ky' wav 16 kHz (CC-BY 4.0)",
+  "source": "https://huggingface.co/datasets/MLCommons/ml_spoken_words/resolve/main/data",
+  "keywords": [
+    "бул",
+    "менен",
+    "эле",
+    "бир",
+    "деп",
+    "мен",
+    "жок",
+    "эмес",
+    "бирок",
+    "алар"
+  ],
+  "split_report": {
+    "clips_total": 41948,
+    "clips_valid": 41948,
+    "official_dev_test_clips_with_train_speaker": {
+      "dev": 5576,
+      "test": 5358
+    },
+    "resplit": "speaker-disjoint re-split {'train': 0.8, 'dev': 0.1, 'test': 0.1}",
+    "clips_after_filter": {
+      "train": 29740,
+      "dev": 6253,
+      "test": 5955
+    }
+  },
+  "n_clips": {
+    "train": 4520,
+    "dev": 963,
+    "test": 951
+  },
+  "feature_shape": [
+    40,
+    98
+  ],
+  "versions": {
+    "python": "3.11.8",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "pyyaml": "6.0.3",
+    "matplotlib": "3.9.0"
+  },
+  "hashes": {
+    "config.yaml": "4ba58ac8434a275979368a9e821d431961d25fff4d9f361563cdd0b05f6149d9",
+    "splits.csv": "1f02aececb1f2e5efcbd916c452ea60f9c99dbce7357dd64178144dfb52c5bbb",
+    "mswc/dev.csv": "04628a7c80cb6418fba94dc4d531102da6f4a65eb720b16e15de1826c04764b2",
+    "mswc/test.csv": "67095cb389fc9d10d9b793d2633318e0055321e339a33d475ee4f0a6ffc76b0a",
+    "mswc/train.csv": "28830bfb900beb304ecb619b0c0d14b8692f0a3dbf23799012a1a200993171db",
+    "X_train.npy": "430b813470ce8d1e4f71c8c87d5c3a842d59259a317f7e854d2f1c411a109c7e",
+    "y_train.npy": "43cdba492103f005700b5559a88ad77f0e0c6b4e0d8716504ef93d0b705df2c1",
+    "X_dev.npy": "c4874ac1816ccd1584ceb43fc56155b68bacfc0797c6e184a3f0e0e37fd1bdbf",
+    "y_dev.npy": "93195ada2e9480bba7571c74cddac7b9fc68177709349091c6174a6b027227dd",
+    "X_test.npy": "c03dc2eee4534d7a5296fadc9dcfb2ea9585459dd8c807169015a84aa6e0dc6e",
+    "y_test.npy": "d9e2d9b2754b91c361903f7c69a17b3c254e5e1853e33fbb3f318871a24fca00"
+  },
+  "runtime_s": 126.6
+}

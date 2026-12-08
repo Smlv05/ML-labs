@@ -1,0 +1,36 @@
+# Individual project: Kyrgyz voice command recognition (MSWC, Kyrgyz part)
+# Paths are relative to this project/ folder.
+seed: 42
+lang: ky
+hf_base: https://huggingface.co/datasets/MLCommons/ml_spoken_words/resolve/main/data
+data_dir: data # raw audio, git-ignored
+output_dir: outputs
+
+# Keywords: "auto" = the n_keywords words with the most TRAIN clips that also have enough
+# dev/test clips. Or give an explicit list, e.g. ["ооба", "жок", "бир", "эки", "үч"].
+# The ranking of all words is saved to outputs/word_counts.csv to help choose.
+keywords: auto
+n_keywords: 10
+min_eval_clips: 20 # a keyword needs at least this many dev AND test clips
+only_valid: true # use only clips with is_valid == True in the MSWC metadata
+fix_speaker_overlap: true # drop dev/test clips of speakers that also appear in train
+
+unknown_ratio: 1.0 # _unknown_ clips per split = ratio * mean keyword-class size
+silence_ratio: 1.0 # _silence_ clips per split = ratio * mean keyword-class size
+quiet_rms: 0.001 # keyword clips quieter than this are listed as label suspects
+
+features: # 40 log-Mel x 98 frames (30 ms window, 10 ms hop)
+  sample_rate: 16000
+  clip_samples: 16000
+  n_fft: 512
+  win_length: 480
+  hop_length: 160
+  n_mels: 40
+  f_min: 20
+  f_max: 7600
+
+train:
+  epochs: 20
+  batch_size: 64
+  lr: 0.001
+  weight_decay: 0.0001
