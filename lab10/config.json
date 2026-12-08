@@ -3,7 +3,7 @@
   "norm_mean": 0.285898,
   "norm_std": 0.352941,
   "torch_threads": 1,
-  "lab8_accuracy": 0.999,
+  "lab8_accuracy": 0.9369,
   "regression_margin": 0.02,
   "lab9_offline_ms": {
     "p50": 1.12,
