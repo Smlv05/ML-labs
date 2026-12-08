@@ -1,0 +1,6 @@
+data/
+outputs/X_*.npy
+outputs/y_*.npy
+outputs/logs/
+__pycache__/
+.pytest_cache/
